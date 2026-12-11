@@ -1,0 +1,9 @@
+NOAA ERDDAP distribution terms
+
+NOAA ERDDAP's metadata for the SODA 2.2.4 depth dataset states that the data
+may be used and redistributed for free. The published ERDDAP configuration
+assigns this dataset the server's standard license text ([standard]).
+Whether those terms also apply to the NPZ subset obtained from IRI remains
+unconfirmed.
+https://upwell.pfeg.noaa.gov/erddap/metadata/iso19115/xml/hawaii_d90f_20ee_c4cb_iso19115.xml
+https://github.com/ERDDAP/erddap/blob/main/development/jetty/config/datasets.xml

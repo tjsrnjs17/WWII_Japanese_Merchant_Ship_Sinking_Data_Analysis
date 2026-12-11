@@ -1,6 +1,3 @@
----
-license: cc-by-4.0
----
 
 # ERA5 daily significant wave height in the western Pacific and Southeast Asian waters
 
@@ -14,8 +11,4 @@ significant height of combined wind waves and swell. Integer-degree grid points
 were selected from the 0.5-degree wave grid (35°S–55°N, 90°E–179°E).
 Values were rounded to 0.01 m. Missing values are JSON null.
 
-Source · Copernicus Climate Change Service / ECMWF.
-[ERA5 post-processed daily statistics](https://doi.org/10.24381/cds.4991cf48).
-Contains modified Copernicus Climate Change Service information 2026.
-The European Commission and ECMWF are not responsible for any use of this material.
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
