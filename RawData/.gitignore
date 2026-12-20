@@ -1,0 +1,7 @@
+_rebuild/
+.venv/
+__pycache__/
+*.pyc
+*.part
+.cdsapirc
+.env

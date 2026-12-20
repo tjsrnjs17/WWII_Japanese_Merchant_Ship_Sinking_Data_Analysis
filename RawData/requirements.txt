@@ -1,0 +1,7 @@
+numpy>=1.26,<3
+pandas>=2.2,<4
+lxml>=5,<7
+netCDF4>=1.7,<2
+pydap==3.5.11
+requests>=2.31,<3
+ecmwf-datastores-client==0.6.0
